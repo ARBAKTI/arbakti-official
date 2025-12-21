@@ -101,7 +101,6 @@ CJS
 const { default: makeWASocket } = require('arbakti_official')
 ```
 
-
 ---
 
 ## ✨ Fitur Utama
