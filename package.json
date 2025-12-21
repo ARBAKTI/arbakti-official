@@ -1,13 +1,13 @@
 {
-  "name": "arbakti_official",
-  "version": "6.6.6",
+  "name": "arbakti-official",
+  "version": "1.1.1",
   "description": "Custom Baileys WhatsApp API",
   "keywords": [
     "arbakti-baileys",
-    "arbakti_official",
+    "arbakti-official",
     "baileys",
-    "baileys/arbakti_official",
-    "arbakti_official/baileys",
+    "baileys/arbakti-official",
+    "arbakti-official/baileys",
     "whatsapp",
     "whatsapp-api",
     "whatsapp-web",
@@ -15,9 +15,9 @@
     "automation",
     "multi-device"
   ],
-  "homepage": "https://www.npmjs.com/package/arbakti_official",
+  "homepage": "https://www.npmjs.com/package/arbakti-official",
   "repository": {
-    "url": "https://github.com/ARBAKTI/arbakti_official.git"
+    "url": "https://github.com/ARBAKTI/arbakti-official.git"
   },
   "license": "MIT",
   "author": "Arbakti",
@@ -39,8 +39,8 @@
     "gen:protobuf": "sh WAProto/GenerateStatics.sh",
     "lint": "eslint src --ext .js,.ts,.jsx,.tsx",
     "lint:fix": "eslint src --fix --ext .js,.ts,.jsx,.tsx",
-    "prepack": "echo 'arbakti_official WhatsApp Library'",
-    "prepare": "echo 'arbakti_official WhatsApp Library'",
+    "prepack": "echo 'arbakti-official WhatsApp Library'",
+    "prepare": "echo 'arbakti-official WhatsApp Library'",
     "preinstall": "node ./engine-requirements.js",
     "release": "release-it",
     "test": "jest"

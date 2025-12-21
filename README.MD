@@ -1,36 +1,36 @@
 <div align="center">
-  <h1>✨ arbakti_official</h1>
+  <h1>✨ arbakti-official</h1>
   <p>Custom WhatsApp library built upon Baileys enhanced, modernized, and elegant ✨</em></p>
 
-  <img src="https://raw.githubusercontent.com/ARBAKTI/arbakti_official/refs/heads/main/public/logo.png" width="300" alt="arbakti_official Banner" />
+  <img src="https://raw.githubusercontent.com/ARBAKTI/arbakti-official/refs/heads/main/public/logo.png" width="300" alt="arbakti-official Banner" />
 
 
   
 ---
 <p>
   <!-- NPM Version -->
-  <a href="https://www.npmjs.com/package/arbakti_official">
-    <img src="https://img.shields.io/npm/v/arbakti_official?color=blueviolet&label=version&logo=npm" alt="npm version" />
+  <a href="https://www.npmjs.com/package/arbakti-official">
+    <img src="https://img.shields.io/npm/v/arbakti-official?color=blueviolet&label=version&logo=npm" alt="npm version" />
   </a>
 
   <!-- NPM Downloads -->
-  <a href="https://www.npmjs.com/package/arbakti_official">
-    <img src="https://img.shields.io/npm/dt/arbakti_official?color=blueviolet&label=downloads&logo=npm" alt="npm downloads" />
+  <a href="https://www.npmjs.com/package/arbakti-official">
+    <img src="https://img.shields.io/npm/dt/arbakti-official?color=blueviolet&label=downloads&logo=npm" alt="npm downloads" />
   </a>
 
   <!-- License -->
-  <a href="https://www.npmjs.com/package/arbakti_official">
-    <img src="https://img.shields.io/npm/l/arbakti_official?color=success&label=license" alt="license" />
+  <a href="https://www.npmjs.com/package/arbakti-official">
+    <img src="https://img.shields.io/npm/l/arbakti-official?color=success&label=license" alt="license" />
   </a>
 
   <!-- Bundle Size -->
-  <a href="https://bundlephobia.com/package/arbakti_official">
-    <img src="https://img.shields.io/bundlephobia/min/arbakti_official?label=minified%20size&color=orange" alt="bundle size" />
+  <a href="https://bundlephobia.com/package/arbakti-official">
+    <img src="https://img.shields.io/bundlephobia/min/arbakti-official?label=minified%20size&color=orange" alt="bundle size" />
   </a>
 
   <!-- Gzip Bundle Size -->
-  <a href="https://bundlephobia.com/package/arbakti_official">
-    <img src="https://img.shields.io/bundlephobia/minzip/arbakti_official?label=minzip%20size&color=orange" alt="gzip bundle size" />
+  <a href="https://bundlephobia.com/package/arbakti-official">
+    <img src="https://img.shields.io/bundlephobia/minzip/arbakti-official?label=minzip%20size&color=orange" alt="gzip bundle size" />
   </a>
 
   <!-- Code Quality (Codacy) -->
@@ -44,10 +44,10 @@
   </a>
 
   <!-- Node Engine Support -->
-  <img src="https://img.shields.io/node/v/arbakti_official?label=node%21engine" alt="node engine" />
+  <img src="https://img.shields.io/node/v/arbakti-official?label=node%21engine" alt="node engine" />
 
   <!-- Types -->
-  <img src="https://img.shields.io/npm/types/arbakti_official?label=types" alt="types" />
+  <img src="https://img.shields.io/npm/types/arbakti-official?label=types" alt="types" />
 </p>
 
 <p>
@@ -60,7 +60,7 @@
 
 ## 📌 Overview
 
-> `arbakti_official` is a refined version of the Baileys library with cleaner API usage, exclusive features like album messaging, newsletter controls, and full-size profile uploads — tailored for modern WhatsApp automation needs.
+> `arbakti-official` is a refined version of the Baileys library with cleaner API usage, exclusive features like album messaging, newsletter controls, and full-size profile uploads — tailored for modern WhatsApp automation needs.
 
 > `Update`
 + All update information is now redirected to the WhatsApp group 
@@ -74,31 +74,31 @@
 @whiskeysockets/baileys
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "npm:arbakti_official"
+  "@whiskeysockets/baileys": "npm:arbakti-official"
 }
 ```
 @adiwajsing/baileys
 ```json
 "dependencies": {
-  "@adiwajshing/baileys": "npm:arbakti_official"
+  "@adiwajshing/baileys": "npm:arbakti-official"
 }
 ```
 
 Or via terminal
 ```bash
-npm install arbakti_official
+npm install arbakti-official
 ```
 
 Importing (**for those who don't fork another repository**)
 
 ESM
 ```bash
-import makeWASocket from 'arbakti_official'
+import makeWASocket from 'arbakti-official'
 ```
 
 CJS
 ```bash
-const { default: makeWASocket } = require('arbakti_official')
+const { default: makeWASocket } = require('arbakti-official')
 ```
 
 ---
@@ -115,7 +115,7 @@ const { default: makeWASocket } = require('arbakti_official')
 
 Proyek ini tidak berafiliasi, terkait, diotorisasi, didukung, atau terhubung secara resmi dengan WhatsApp atau anak perusahaannya. Situs resmi WhatsApp ada di whatsapp.com.
 
-Pengelola arbakti_official tidak mendukung penggunaan aplikasi ini untuk melanggar Ketentuan Layanan WhatsApp. Kami menekankan tanggung jawab pribadi pengguna untuk menggunakan secara adil dan bertanggung jawab.
+Pengelola arbakti-official tidak mendukung penggunaan aplikasi ini untuk melanggar Ketentuan Layanan WhatsApp. Kami menekankan tanggung jawab pribadi pengguna untuk menggunakan secara adil dan bertanggung jawab.
 
 Gunakan dengan bijak. Hindari spam. Jangan gunakan otomatisasi berlebihan.
 
@@ -125,16 +125,16 @@ Gunakan dengan bijak. Hindari spam. Jangan gunakan otomatisasi berlebihan.
 ### Contoh Dasar
 
 ```javascript
-const { default: makeWASocket, DisconnectReason, useMultiFileAuthState } = require('arbakti_official')
+const { default: makeWASocket, DisconnectReason, useMultiFileAuthState } = require('arbakti-official')
 const { Boom } = require('@hapi/boom')
 
 async function connectToWhatsApp() {
-    const { state, saveCreds } = await useMultiFileAuthState('auth_info_arbakti_official')
+    const { state, saveCreds } = await useMultiFileAuthState('auth_info_arbakti-official')
     
     const sock = makeWASocket({
         auth: state,
         printQRInTerminal: true,
-        browser: ['arbakti_official', 'Desktop', '3.0']
+        browser: ['arbakti-official', 'Desktop', '3.0']
     })
 
     sock.ev.on('connection.update', (update) => {
@@ -158,7 +158,7 @@ async function connectToWhatsApp() {
             
             // Balas otomatis
             await sock.sendMessage(m.key.remoteJid!, { 
-                text: 'Halo! Saya bot WhatsApp menggunakan arbakti_official 🤖' 
+                text: 'Halo! Saya bot WhatsApp menggunakan arbakti-official 🤖' 
             })
         }
     })
@@ -175,7 +175,7 @@ Disclaimer : Docs ini masih dalam tahap beta, jadi ada kesalahan atau ketidakses
 
 ## 🔌 Koneksi Akun
 
-WhatsApp menyediakan API multi-device yang memungkinkan arbakti_official terautentikasi sebagai klien WhatsApp sekunder melalui QR code atau pairing code.
+WhatsApp menyediakan API multi-device yang memungkinkan arbakti-official terautentikasi sebagai klien WhatsApp sekunder melalui QR code atau pairing code.
 
 ### Hubungkan dengan QR Code
 
@@ -183,7 +183,7 @@ WhatsApp menyediakan API multi-device yang memungkinkan arbakti_official teraute
 > Sesuaikan nama browser menggunakan konstanta `Browsers`. Lihat konfigurasi yang tersedia di bawah.
 
 ```javascript
-const { default: makeWASocket, Browsers } = require("arbakti_official")
+const { default: makeWASocket, Browsers } = require("arbakti-official")
 
 const sock = makeWASocket({
     browser: Browsers.ubuntu('My App'),
@@ -201,7 +201,7 @@ Setelah koneksi berhasil, QR code akan muncul di terminal. Pindai dengan WhatsAp
 Nomor telepon harus tanpa `+`, `()`, atau `-`, dan sertakan kode negara.
 
 ```javascript
-const { default: makeWASocket } = require("arbakti_official")
+const { default: makeWASocket } = require("arbakti-official")
 
 const sock = makeWASocket({
     printQRInTerminal: false
@@ -209,15 +209,15 @@ const sock = makeWASocket({
 
 // Pairing Normal
 if (!sock.authState.creds.registered) {
-    const number = '6285134816783'
+    const number = '628155177925'
     const code = await sock.requestPairingCode(number)
     console.log('🔑 Kode Pairing:', code)
 }
 
 // Pairing Kustom
 if (!sock.authState.creds.registered) {
-    const pair = "YP240125" // 8 karakter
-    const number = '6285134816783'
+    const pair = "AKATSUKI" // 8 karakter
+    const number = '628155177925'
     const code = await sock.requestPairingCode(number, pair)
     console.log('🔑 Kode Pairing Kustom:', code)
 }
@@ -226,10 +226,10 @@ if (!sock.authState.creds.registered) {
 ### Terima Riwayat Lengkap
 
 1. Setel `syncFullHistory` ke `true`.
-2. Secara default, arbakti_official menggunakan konfigurasi Chrome. Untuk koneksi seperti desktop (untuk riwayat pesan lebih banyak), gunakan:
+2. Secara default, arbakti-official menggunakan konfigurasi Chrome. Untuk koneksi seperti desktop (untuk riwayat pesan lebih banyak), gunakan:
 
 ```javascript
-const { default: makeWASocket, Browsers } = require("arbakti_official")
+const { default: makeWASocket, Browsers } = require("arbakti-official")
 
 const sock = makeWASocket({
     browser: Browsers.macOS('Desktop'),
@@ -244,7 +244,7 @@ const sock = makeWASocket({
 Untuk penggunaan grup, implementasikan caching metadata grup:
 
 ```javascript
-const { default: makeWASocket } = require("arbakti_official")
+const { default: makeWASocket } = require("arbakti-official")
 const NodeCache = require('node-cache')
 
 const groupCache = new NodeCache({ stdTTL: 5 * 60, useClones: false })
@@ -289,11 +289,11 @@ const sock = makeWASocket({
 Hindari pemindaian QR code berulang dengan menyimpan kredensial:
 
 ```javascript
-const makeWASocket = require("arbakti_official").default
-const { useMultiFileAuthState } = require("arbakti_official")
+const makeWASocket = require("arbakti-official").default
+const { useMultiFileAuthState } = require("arbakti-official")
 
 async function connect() {
-    const { state, saveCreds } = await useMultiFileAuthState('auth_info_arbakti_official')
+    const { state, saveCreds } = await useMultiFileAuthState('auth_info_arbakti-official')
     const sock = makeWASocket({ auth: state })
     sock.ev.on('creds.update', saveCreds)
 }
@@ -314,12 +314,12 @@ sock.ev.on('messages.upsert', ({ messages }) => {
 ### Contoh Mulai
 
 ```javascript
-const makeWASocket = require("arbakti_official").default
-const { DisconnectReason, useMultiFileAuthState } = require("arbakti_official")
+const makeWASocket = require("arbakti-official").default
+const { DisconnectReason, useMultiFileAuthState } = require("arbakti-official")
 const { Boom } = require('@hapi/boom')
 
 async function connectToWhatsApp() {
-    const { state, saveCreds } = await useMultiFileAuthState('auth_info_arbakti_official')
+    const { state, saveCreds } = await useMultiFileAuthState('auth_info_arbakti-official')
     const sock = makeWASocket({
         auth: state,
         printQRInTerminal: true
@@ -384,21 +384,21 @@ sock.ev.on('messages.update', event => {
 
 ## 🗄️ Implementasi Data Store
 
-arbakti_official tidak menyertakan penyimpanan default untuk obrolan, kontak, atau pesan. Namun, implementasi in-memory sederhana disediakan. Store mendengarkan update obrolan, pesan baru, dll., untuk menjaga data tetap terkini.
+arbakti-official tidak menyertakan penyimpanan default untuk obrolan, kontak, atau pesan. Namun, implementasi in-memory sederhana disediakan. Store mendengarkan update obrolan, pesan baru, dll., untuk menjaga data tetap terkini.
 
 > [!IMPORTANT]  
 > Saya sangat merekomendasikan membangun data store sendiri, karena menyimpan seluruh riwayat obrolan di memori sangat boros RAM.
 
 ```javascript
-const makeWASocket = require("arbakti_official").default
-const { makeInMemoryStore } = require("arbakti_official")
+const makeWASocket = require("arbakti-official").default
+const { makeInMemoryStore } = require("arbakti-official")
 
 const store = makeInMemoryStore({ })
 
-store.readFromFile('./arbakti_official_store.json')
+store.readFromFile('./arbakti-official_store.json')
 
 setInterval(() => {
-    store.writeToFile('./arbakti_official_store.json')
+    store.writeToFile('./arbakti-official_store.json')
 }, 10_000)
 
 const sock = makeWASocket({ })
@@ -582,7 +582,7 @@ await sock.sendMessage(
 ### Kirim dengan Pratinjau Tautan
 
 1. Secara default, WA tidak punya generasi tautan dari web.
-2. arbakti_official punya fungsi untuk pratinjau tautan.
+2. arbakti-official punya fungsi untuk pratinjau tautan.
 3. Tambahkan `link-preview-js` dengan `npm i link-preview-js`.
 4. Kirim tautan:
 
@@ -590,7 +590,7 @@ await sock.sendMessage(
 await sock.sendMessage(
     jid,
     {
-        text: 'Halo, ini dikirim menggunakan https://npmjs.com/arbakti_official'
+        text: 'Halo, ini dikirim menggunakan https://npmjs.com/arbakti-official'
     }
 )
 ```
@@ -601,7 +601,7 @@ Pengiriman media (video, stiker, gambar) lebih mudah & efisien.
 
 > [!NOTE] Di pesan media, bisa gunakan `{ stream: Stream }` atau `{ url: Url }` atau Buffer langsung, lihat contoh di bawah.
 
-arbakti_official tidak muat seluruh buffer ke memori; enkripsi sebagai stream.
+arbakti-official tidak muat seluruh buffer ke memori; enkripsi sebagai stream.
 
 > [!TIP] Gunakan Stream atau Url untuk hemat memori.
 
@@ -720,7 +720,7 @@ Untuk simpan media yang diterima:
 
 ```javascript
 import { createWriteStream } from 'fs'
-import { downloadMediaMessage, getContentType } from 'arbakti_official'
+import { downloadMediaMessage, getContentType } from 'arbakti-official'
 
 sock.ev.on('messages.upsert', async ({ messages: [m] }) => {
     if (!m.message) return
@@ -1270,9 +1270,9 @@ console.log(`nama daftar: ${bList.name}, penerima: ${bList.recipients}`)
 
 ## 🛠️ Fungsi Kustom
 
-arbakti_official dirancang untuk fungsi kustom. Tambahkan ekstensi sendiri tanpa fork.
+arbakti-official dirancang untuk fungsi kustom. Tambahkan ekstensi sendiri tanpa fork.
 
-### Aktifkan Level Debug di Log arbakti_official
+### Aktifkan Level Debug di Log arbakti-official
 
 ```javascript
 const sock = makeWASocket({
@@ -1351,6 +1351,6 @@ Didistribusikan di bawah Lisensi GPL-3.0. Lihat [LICENSE](LICENSE) untuk info le
 ---
 
 <div align="center">
-  Fork dan dimodifikasi oleh Tim arbakti_official.  
-  arbakti_official - API WhatsApp Web Modern dengan Perbaikan @lid Ke @pn
+  Fork dan dimodifikasi oleh Tim arbakti-official.  
+  arbakti-official - API WhatsApp Web Modern dengan Perbaikan @lid Ke @pn
 </div>
